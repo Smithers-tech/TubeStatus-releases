@@ -1,0 +1,43 @@
+# Tube Status
+
+An Android app and home-screen widget for London's trains: which lines have problems, and when the next trains leave from stations near you. No account, no ads and no tracking.
+
+<img src="screenshots/trains.png" width="250" alt="Trains near you, with live departures"> <img src="screenshots/status.png" width="250" alt="Line status page"> <img src="screenshots/widget.png" width="250" alt="Widget preview and line picker">
+
+## Download
+
+Get the latest **TubeStatus-x.xx.apk** from the **[Releases](https://github.com/Smithers-tech/TubeStatus-releases/releases/latest)** page. Open it on your phone and tap **Install**. If Android asks, allow your browser to install apps.
+
+Requires Android 12 or newer.
+
+## What it does
+
+- **Widget:** every line you choose, in its own colour, with a coloured square for its status.
+- **Status:** lines with problems first. Tap one to read TfL's explanation.
+- **Trains:** live departures from nearby stations, or any station you search for, with a rough "Leave in" time based on the walk.
+- **Stops:** tap a train to list where it's going. Elizabeth line and Overground trains show that train's own stops when National Rail has them. Otherwise you see the line's usual stops.
+- Covers the Tube, Elizabeth line, Overground, DLR, trams and cable car.
+
+## Tips
+
+- If the widget stops updating by itself, set the app's **Battery** setting to **Unrestricted**.
+- Live times come from other services and can be late or wrong. Check the station boards if it matters.
+
+## Privacy
+
+Your location is used on your phone to find nearby stations and isn't sent anywhere by the app. The app asks TfL and National Rail about stations and lines, so they can see your internet address and which stations you look up. You can refuse location and search for stations instead.
+
+## Verifying the download
+
+Releases are signed with this certificate (SHA-256):
+`F9:2F:98:F5:DC:D3:BC:9A:9F:65:73:64:0D:C6:50:69:AA:77:AD:15:AA:91:A1:E3:E1:F0:13:C0:37:B1:BA:20`
+
+## Data
+
+Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019.
+
+Elizabeth line and Overground stops: National Rail.
+
+---
+
+Not affiliated with or endorsed by Transport for London or National Rail.
