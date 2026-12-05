@@ -14,9 +14,10 @@ Requires Android 12 or newer.
 
 - **Widget:** every line you choose, in its own colour, with a coloured square for its status.
 - **Status:** lines with problems first. Tap one to read TfL's explanation.
-- **Trains:** live departures from nearby stations, or any station you search for, with a rough "Leave in" time based on the walk.
+- **Trains:** live departures from nearby stations, or any station you search for. Walking times follow real streets to the nearest entrance, and "Leave in" adds time to get down to the platform at deep stations.
 - **Stops:** tap a train to list where it's going. Elizabeth line and Overground trains show that train's own stops when National Rail has them. Otherwise you see the line's usual stops.
 - Covers the Tube, Elizabeth line, Overground, DLR, trams and cable car.
+- Seven colour themes, including Midnight for dark mode.
 
 ## Tips
 
@@ -25,7 +26,7 @@ Requires Android 12 or newer.
 
 ## Privacy
 
-Your location is used on your phone to find nearby stations and isn't sent anywhere by the app. The app asks TfL and National Rail about stations and lines, so they can see your internet address and which stations you look up. You can refuse location and search for stations instead.
+Your location is used to find nearby stations and isn't stored. To work out walking routes, it's sent to OpenStreetMap's route finder ([routing.openstreetmap.de](https://routing.openstreetmap.de), run by FOSSGIS). The app asks TfL and National Rail about stations and lines, so they can see your internet address and which stations you look up. You can refuse location and search for stations instead.
 
 ## Verifying the download
 
@@ -37,6 +38,8 @@ Releases are signed with this certificate (SHA-256):
 Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019.
 
 Elizabeth line and Overground stops: National Rail.
+
+Walking routes and station depths: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 
 ---
 
