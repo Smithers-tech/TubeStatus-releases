@@ -2,7 +2,7 @@
 
 An Android app and home-screen widget for London's trains: which lines have problems, and when the next trains leave from stations near you. No account, no ads and no tracking.
 
-<img src="screenshots/trains.png" width="250" alt="Trains near you, with live departures"> <img src="screenshots/status.png" width="250" alt="Line status page"> <img src="screenshots/widget.png" width="250" alt="Widget preview and line picker">
+<img src="screenshots/trains.png" width="200" alt="Trains near you, with live departures"> <img src="screenshots/status.png" width="200" alt="Line status page"> <img src="screenshots/settings.png" width="200" alt="Settings: your lines, with a preview of the widget"> <img src="screenshots/guide.png" width="200" alt="The welcome guide's last card: choose your lines">
 
 ## Download
 
@@ -17,6 +17,8 @@ Requires Android 12 or newer.
 - **Trains:** live departures from nearby stations, or any station you search for. Walking times follow real streets to the nearest entrance, and "Leave in" adds time to get down to the platform at deep stations.
 - **Stops:** tap a train to list where it's going. Elizabeth line and Overground trains show that train's own stops when National Rail has them. Otherwise you see the line's usual stops.
 - Covers the Tube, Elizabeth line, Overground, DLR, trams and cable car.
+- **Your lines:** tick the lines you use in Settings (the ⚙ button, top right). The widget shows them and the Status tab puts them first.
+- A short welcome guide the first time you open the app, which you can replay from Settings.
 - Seven colour themes, including Midnight for dark mode.
 
 ## Tips
