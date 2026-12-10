@@ -2,7 +2,7 @@
 
 An Android app and home-screen widget for London's trains: which lines have problems, and when the next trains leave from stations near you. No account, no ads and no tracking.
 
-<img src="screenshots/trains.png" width="200" alt="Trains near you, with live departures"> <img src="screenshots/status.png" width="200" alt="Line status page"> <img src="screenshots/settings.png" width="200" alt="Settings: your lines, with a preview of the widget"> <img src="screenshots/guide.png" width="200" alt="The welcome guide's last card: choose your lines">
+<img src="screenshots/widget.png" width="200" alt="The widget on a home screen: every line in its own colour, with a status square"> <img src="screenshots/trains.png" width="200" alt="Trains near you, with live departures"> <img src="screenshots/status.png" width="200" alt="Line status page"> <img src="screenshots/settings.png" width="200" alt="Settings: your lines, with a preview of the widget"> <img src="screenshots/guide.png" width="200" alt="The welcome guide's last card: choose your lines">
 
 ## Download
 
