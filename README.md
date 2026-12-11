@@ -2,7 +2,7 @@
 
 An Android app and home-screen widget for London's trains: which lines have problems, and when the next trains leave from stations near you. No account, no ads and no tracking.
 
-<img src="screenshots/widget.png" width="200" alt="The widget on a home screen: every line in its own colour, with a status square"> <img src="screenshots/trains.png" width="200" alt="Trains near you, with live departures"> <img src="screenshots/status.png" width="200" alt="Line status page"> <img src="screenshots/settings.png" width="200" alt="Settings: your lines, with a preview of the widget"> <img src="screenshots/guide.png" width="200" alt="The welcome guide's last card: choose your lines">
+<img src="screenshots/widget.png" width="200" alt="The widget on a home screen: every line in its own colour, with a status square"> <img src="screenshots/trains.png" width="200" alt="Trains near you, with live departures, on time pills and where each train was last seen"> <img src="screenshots/status.png" width="200" alt="Line status page"> <img src="screenshots/settings.png" width="200" alt="Settings: your lines, with a preview of the widget"> <img src="screenshots/guide.png" width="200" alt="The welcome guide's last card: choose your lines">
 
 ## Download
 
@@ -15,6 +15,7 @@ Requires Android 12 or newer.
 - **Widget:** every line you choose, in its own colour, with a coloured square for its status.
 - **Status:** lines with problems first. Tap one to read TfL's explanation.
 - **Trains:** live departures from nearby stations, or any station you search for. Walking times follow real streets to the nearest entrance, and "Leave in" adds time to get down to the platform at deep stations.
+- **Running late?** Elizabeth line and Overground trains show whether they're on time or late, where they were last seen, and National Rail's reason for a delay or cancellation.
 - **Stops:** tap a train to list where it's going. Elizabeth line and Overground trains show that train's own stops when National Rail has them. Otherwise you see the line's usual stops.
 - Covers the Tube, Elizabeth line, Overground, DLR, trams and cable car.
 - **Your lines:** tick the lines you use in Settings (the ⚙ button, top right). The widget shows them and the Status tab puts them first.
@@ -39,7 +40,7 @@ Releases are signed with this certificate (SHA-256):
 
 Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019.
 
-Elizabeth line and Overground stops: National Rail.
+Elizabeth line and Overground stops, delays and last-seen positions: National Rail.
 
 Walking routes and station depths: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 
